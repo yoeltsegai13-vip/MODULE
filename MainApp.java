@@ -6,18 +6,23 @@ import item.ItemManager;
 public class MainApp {
     public static void main(String[] args) {
 
-        UserManager usr = new UserManager();
-        ItemManager itm = new ItemManager();
+        UserManager userManager = new UserManager();
+        ItemManager itemManager= new ItemManager();
 
-        usr.addUser("John");
-        usr.addUser("Mary");
+        // Add Users
+        usr.addUser("John Doe");
+        usr.addUser("Mary Smith");
 
+        // Add items
         itm.addItem("Laptop");
-        itm.addItem("Phone");
+        itm.addItem("SmartPhone");
 
-        System.out.println("=== REPORT ===");
-        usr.displayUsers();
+        // Display data from both modules
+        System.out.println("=== SYSTEM DATA REPORT ===\n");
+
+        userManagerr.displayUsers();
         System.out.println();
-        itm.displayItems();
+
+        itemManager.displayItems();
     }
 }
