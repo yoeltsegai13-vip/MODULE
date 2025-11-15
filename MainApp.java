@@ -6,13 +6,18 @@ import item.ItemManager;
 public class MainApp {
     public static void main(String[] args) {
 
-        UserManager u = new UserManager();
-        ItemManager i = new ItemManager();
+        UserManager usr = new UserManager();
+        ItemManager itm = new ItemManager();
 
-        u.addUser("John");
-        i.addItem("Laptop");
+        usr.addUser("John");
+        usr.addUser("Mary");
 
-        u.displayUsers();
-        i.displayItems();
+        itm.addItem("Laptop");
+        itm.addItem("Phone");
+
+        System.out.println("=== REPORT ===");
+        usr.displayUsers();
+        System.out.println();
+        itm.displayItems();
     }
 }
